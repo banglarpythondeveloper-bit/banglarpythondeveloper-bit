@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+<<<<<<< 
 ## A very good day to you, Sir
 
 <!--
